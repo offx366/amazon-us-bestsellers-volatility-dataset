@@ -1,0 +1,198 @@
+category_id,department,browse_node,category_name,complete_days,unique_asins_30d,churn_above_100,priced_asins_ge10d,pct_with_10pct_price_swing,median_price_swing_pct
+www.amazon.com:musical-instruments:11971311,musical-instruments,11971311,Bass Guitars,30,567,467,87,43.7,5.0
+www.amazon.com:fashion:7147442011,fashion,7147442011,Girls,30,525,425,89,74.2,20.3
+www.amazon.com:fashion:7147443011,fashion,7147443011,Boys,30,521,421,99,74.7,23.6
+www.amazon.com:sporting-goods:3386071,sporting-goods,3386071,Fan Shop,30,457,357,94,67.0,21.9
+www.amazon.com:photo:3017941,photo,3017941,DSLR Cameras,30,415,315,87,29.9,3.4
+www.amazon.com:fashion:7147444011,fashion,7147444011,Baby,30,414,314,95,80.0,25.1
+www.amazon.com:fashion:7147445011,fashion,7147445011,Novelty & More,30,414,314,106,72.6,24.2
+www.amazon.com:appliances:3741261,appliances,3741261,Cooktops,30,379,279,105,68.6,23.5
+www.amazon.com:fashion:root,fashion,,"Clothing, Shoes & Jewelry",30,370,270,111,76.6,26.3
+www.amazon.com:musical-instruments:11971241,musical-instruments,11971241,Guitars,30,370,270,97,62.9,17.7
+www.amazon.com:appliances:3741411,appliances,3741411,Ranges,30,362,262,87,24.1,0.0
+www.amazon.com:appliances:3741271,appliances,3741271,Dishwashers,28,357,257,85,30.6,1.3
+www.amazon.com:fashion:7147441011,fashion,7147441011,Men,30,355,255,104,76.9,24.5
+www.amazon.com:toys-and-games:root,toys-and-games,,Toys & Games,30,353,253,108,69.4,28.2
+www.amazon.com:kitchen:1063916,kitchen,1063916,Kitchen & Table Linens,30,351,251,108,79.6,25.0
+www.amazon.com:kitchen:13162311,kitchen,13162311,Dining & Entertaining,30,349,249,115,82.6,25.0
+www.amazon.com:kitchen:root,kitchen,,Kitchen & Dining,30,340,240,114,71.1,19.8
+www.amazon.com:appliances:3741331,appliances,3741331,Freezers,29,338,238,108,39.8,5.4
+www.amazon.com:fashion:7586165011,fashion,7586165011,Costumes & Accessories,30,335,235,119,65.5,17.7
+www.amazon.com:pc:565108,pc,565108,Laptops,28,332,232,114,43.0,7.3
+www.amazon.com:lawn-garden:13400641,lawn-garden,13400641,Outdoor Storage,30,324,224,113,50.4,10.0
+www.amazon.com:pc:565098,pc,565098,Desktops,30,323,223,111,53.2,12.6
+www.amazon.com:sporting-goods:3407731,sporting-goods,3407731,Exercise & Fitness,30,317,217,114,84.2,25.0
+www.amazon.com:photo:499248,photo,499248,Lenses,30,315,215,101,40.6,5.3
+www.amazon.com:lawn-garden:13638732011,lawn-garden,13638732011,Outdoor Heating,30,307,207,112,80.4,17.8
+www.amazon.com:industrial:18746931011,industrial,18746931011,Digital Signage,30,306,206,108,47.2,5.7
+www.amazon.com:sporting-goods:10971181011,sporting-goods,10971181011,Sports,29,302,202,117,76.9,24.5
+www.amazon.com:automotive:13591416011,automotive,13591416011,Paint & Paint Supplies,30,299,199,106,56.6,14.6
+www.amazon.com:sporting-goods:root,sporting-goods,,Sports & Outdoors,29,298,198,123,68.3,21.0
+www.amazon.com:toys-and-games:165993011,toys-and-games,165993011,Action & Toy Figures,29,288,188,108,71.3,25.0
+www.amazon.com:appliances:3741441,appliances,3741441,Range Hoods,30,287,187,109,75.2,21.2
+www.amazon.com:arts-crafts:12897221,arts-crafts,12897221,Knitting & Crochet,30,286,186,119,63.9,17.7
+www.amazon.com:kitchen:13217501,kitchen,13217501,Glassware & Drinkware,30,285,185,107,68.2,17.7
+www.amazon.com:musical-instruments:405758011,musical-instruments,405758011,Band & Orchestra,30,285,185,114,60.5,14.3
+www.amazon.com:lawn-garden:552808,lawn-garden,552808,Generators & Portable Power,30,283,183,104,68.3,15.2
+www.amazon.com:toys-and-games:166118011,toys-and-games,166118011,Dolls & Accessories,30,282,182,116,73.3,31.6
+www.amazon.com:sporting-goods:706814011,sporting-goods,706814011,Outdoor Recreation,30,281,181,115,78.3,23.5
+www.amazon.com:sporting-goods:3394801,sporting-goods,3394801,Accessories,30,280,180,126,64.3,20.0
+www.amazon.com:appliances:root,appliances,,Appliances,29,279,179,119,68.1,17.6
+www.amazon.com:appliances:17921061011,appliances,17921061011,"Refrigerators, Freezers & Ice Cube Makers",29,276,176,109,56.9,11.1
+www.amazon.com:industrial:6066126011,industrial,6066126011,Additive Manufacturing Products,30,272,172,117,83.8,25.0
+www.amazon.com:wireless:3345523011,wireless,3345523011,SIM Cards & Prepaid Minutes,30,271,171,109,33.9,0.0
+www.amazon.com:arts-crafts:12899121,arts-crafts,12899121,Fabric,26,269,169,100,40.0,5.1
+www.amazon.com:home-garden:284507,home-garden,284507,Kitchen & Dining,30,269,169,114,64.9,19.8
+www.amazon.com:home-garden:root,home-garden,,Home & Kitchen,30,267,167,126,73.0,20.1
+www.amazon.com:lawn-garden:551242,lawn-garden,551242,Mowers & Outdoor Power Tools,30,264,164,108,61.1,15.0
+www.amazon.com:kitchen:289814,kitchen,289814,Cookware,30,260,160,112,62.5,16.1
+www.amazon.com:fashion:9479199011,fashion,9479199011,Luggage & Travel Gear,30,255,155,117,76.9,25.0
+www.amazon.com:hi:120225786011,hi,120225786011,Air Tools,30,254,154,116,68.1,25.0
+www.amazon.com:automotive:15857511,automotive,15857511,Exterior Accessories,30,253,153,110,71.8,17.7
+www.amazon.com:musical-instruments:11970241,musical-instruments,11970241,Drums & Percussion,30,253,153,121,69.4,23.5
+www.amazon.com:toys-and-games:256994011,toys-and-games,256994011,"Bikes, Skates & Ride-Ons",30,253,153,108,78.7,22.5
+www.amazon.com:hi:root,hi,,Tools & Home Improvement,30,248,148,127,66.1,17.7
+www.amazon.com:industrial:383598011,industrial,383598011,Cutting Tools,30,248,148,109,58.7,17.0
+www.amazon.com:kitchen:289754,kitchen,289754,Kitchen Utensils & Gadgets,30,245,145,121,76.9,20.0
+www.amazon.com:lawn-garden:553760,lawn-garden,553760,Grills & Outdoor Cooking,30,244,144,107,68.2,19.1
+www.amazon.com:photo:172421,photo,172421,Camcorders,28,244,144,103,66.0,17.8
+www.amazon.com:home-garden:1063306,home-garden,1063306,Furniture,30,242,142,112,74.1,19.0
+www.amazon.com:lawn-garden:553788,lawn-garden,553788,Outdoor Décor,30,241,141,113,89.4,27.1
+www.amazon.com:arts-crafts:2237594011,arts-crafts,2237594011,Organization & Storage,30,240,140,114,69.3,17.7
+www.amazon.com:automotive:15710351,automotive,15710351,Performance Parts & Accessories,30,240,140,105,44.8,5.3
+www.amazon.com:home-garden:1063252,home-garden,1063252,Bedding,30,240,140,114,86.0,28.9
+www.amazon.com:wireless:2407760011,wireless,2407760011,"Cases, Holsters & Clips",30,240,140,122,77.9,25.0
+www.amazon.com:arts-crafts:root,arts-crafts,,"Arts, Crafts & Sewing",30,238,138,120,64.2,17.7
+www.amazon.com:musical-instruments:11969981,musical-instruments,11969981,Keyboards,30,238,138,117,56.4,14.3
+www.amazon.com:pet-supplies:2975481011,pet-supplies,2975481011,Horses,30,237,137,100,43.0,4.9
+www.amazon.com:toys-and-games:166092011,toys-and-games,166092011,Building & Construction Toys,30,237,137,103,43.7,5.1
+www.amazon.com:electronics:541966,electronics,541966,Computers & Accessories,30,235,135,120,75.0,22.7
+www.amazon.com:home-garden:1063278,home-garden,1063278,Home Décor,30,235,135,122,82.8,25.0
+www.amazon.com:electronics:root,electronics,,Electronics,30,234,134,117,65.8,17.7
+www.amazon.com:pc:root,pc,,Computers & Accessories,29,234,134,113,65.5,17.7
+www.amazon.com:arts-crafts:12896841,arts-crafts,12896841,Fabric Painting & Dyeing,30,232,132,117,52.1,11.1
+www.amazon.com:kitchen:289728,kitchen,289728,Bar Tools & Drinkware,30,231,131,113,72.6,20.0
+www.amazon.com:lawn-garden:root,lawn-garden,,"Patio, Lawn & Garden",30,231,131,119,69.7,17.7
+www.amazon.com:sporting-goods:706813011,sporting-goods,706813011,Hunting & Fishing,30,231,131,120,65.0,18.8
+www.amazon.com:beauty:root,beauty,,Beauty & Personal Care,29,229,129,127,74.8,31.4
+www.amazon.com:industrial:root,industrial,,Industrial & Scientific,30,229,129,118,72.0,17.7
+www.amazon.com:kitchen:289668,kitchen,289668,Bakeware,30,229,129,110,71.8,25.0
+www.amazon.com:appliances:2399939011,appliances,2399939011,Ice Makers,28,228,128,103,66.0,19.3
+www.amazon.com:pc:1292115011,pc,1292115011,Monitors,30,228,128,123,65.9,17.6
+www.amazon.com:wireless:7072561011,wireless,7072561011,Cell Phones,30,227,127,115,40.9,8.2
+www.amazon.com:toys-and-games:166164011,toys-and-games,166164011,Electronics for Kids,30,226,126,109,62.4,21.0
+www.amazon.com:arts-crafts:2237329011,arts-crafts,2237329011,Needlework,30,224,124,119,68.1,17.7
+www.amazon.com:musical-instruments:8882494011,musical-instruments,8882494011,Amplifiers & Effects,30,224,124,106,62.3,16.0
+www.amazon.com:photo:172435,photo,172435,Accessories,30,223,123,116,73.3,17.8
+www.amazon.com:office-products:1069254,office-products,1069254,Presentation Boards,30,222,122,113,70.8,17.7
+www.amazon.com:photo:172437,photo,172437,Bags & Cases,30,222,122,114,73.7,22.4
+www.amazon.com:toys-and-games:166057011,toys-and-games,166057011,Arts & Crafts,30,222,122,120,80.0,27.7
+www.amazon.com:beauty:11056591,beauty,11056591,Fragrance,30,221,121,121,74.4,25.0
+www.amazon.com:photo:499320,photo,499320,Binoculars & Scopes,30,221,121,113,78.8,26.3
+www.amazon.com:beauty:15144566011,beauty,15144566011,Salon & Spa Equipment,30,220,120,123,61.0,17.7
+www.amazon.com:automotive:346333011,automotive,346333011,Motorcycle & ATV,30,218,118,107,47.7,9.1
+www.amazon.com:arts-crafts:2747968011,arts-crafts,2747968011,"Painting, Drawing & Art Supplies",30,217,117,120,75.0,24.6
+www.amazon.com:home-garden:3206325011,home-garden,3206325011,Kids' Home Store,29,217,117,118,86.4,21.2
+www.amazon.com:beauty:11057241,beauty,11057241,Hair Care,30,216,116,119,72.3,25.7
+www.amazon.com:office-products:1068972,office-products,1068972,"Envelopes, Mailers & Shipping Supplies",30,215,115,113,46.0,7.1
+www.amazon.com:electronics:172541,electronics,172541,Headphones,30,214,114,114,66.7,17.7
+www.amazon.com:pc:193870011,pc,193870011,Computer Components,30,214,114,109,59.6,17.0
+www.amazon.com:toys-and-games:166242011,toys-and-games,166242011,Collectible Card Games,30,214,114,100,70.0,17.7
+www.amazon.com:electronics:502394,electronics,502394,Camera & Photo,29,213,113,117,76.9,25.0
+www.amazon.com:kitchen:979832011,kitchen,979832011,Home Brewing & Wine Making,30,213,113,109,48.6,8.3
+www.amazon.com:pc:1292110011,pc,1292110011,Data Storage,30,213,113,113,62.8,17.6
+www.amazon.com:photo:root,photo,,Camera & Photo Products,30,213,113,114,78.1,25.0
+www.amazon.com:automotive:15736321,automotive,15736321,Light & Lighting Accessories,30,212,112,114,71.1,25.0
+www.amazon.com:automotive:root,automotive,,Automotive,30,210,110,108,69.4,18.5
+www.amazon.com:beauty:3777891,beauty,3777891,Personal Care,29,210,110,123,76.4,32.6
+www.amazon.com:hpc:3777891,hpc,3777891,Personal Care,29,210,110,123,76.4,32.6
+www.amazon.com:photo:330405011,photo,330405011,Point & Shoot Digital Cameras,29,209,109,115,68.7,22.8
+www.amazon.com:beauty:11058281,beauty,11058281,Makeup,30,208,108,117,70.1,42.0
+www.amazon.com:toys-and-games:166316011,toys-and-games,166316011,Dressing Up & Costumes,30,208,108,116,82.8,31.6
+www.amazon.com:industrial:383599011,industrial,383599011,Fasteners,30,206,106,110,52.7,11.1
+www.amazon.com:office-products:root,office-products,,Office Products,30,205,105,119,47.1,6.4
+www.amazon.com:pc:3012292011,pc,3012292011,External Components,29,205,105,115,63.5,17.7
+www.amazon.com:arts-crafts:12896081,arts-crafts,12896081,Beading & Jewelry Making,30,204,104,112,67.0,17.8
+www.amazon.com:hi:495224,hi,495224,Lighting & Ceiling Fans,30,204,104,119,91.6,31.6
+www.amazon.com:hpc:root,hpc,,Health & Household,30,204,104,122,63.1,17.9
+www.amazon.com:industrial:5772192011,industrial,5772192011,Commercial Lighting,30,204,104,112,77.7,18.2
+www.amazon.com:sporting-goods:2358921011,sporting-goods,2358921011,Memorabilia Display & Storage,30,204,104,115,72.2,20.0
+www.amazon.com:electronics:281407,electronics,281407,Accessories & Supplies,29,203,103,116,69.0,17.7
+www.amazon.com:musical-instruments:root,musical-instruments,,Musical Instruments,30,203,103,119,61.3,17.7
+www.amazon.com:grocery:root,grocery,,Grocery & Gourmet Food,30,202,102,104,71.2,22.5
+www.amazon.com:hi:495266,hi,495266,Electrical,30,202,102,125,72.8,21.5
+www.amazon.com:wireless:2407755011,wireless,2407755011,Accessories,29,202,102,116,67.2,17.7
+www.amazon.com:beauty:17242866011,beauty,17242866011,"Foot, Hand & Nail Care",30,201,101,112,81.2,25.0
+www.amazon.com:electronics:1077068,electronics,1077068,Car Electronics,30,201,101,109,67.0,17.7
+www.amazon.com:hi:511228,hi,511228,Hardware,30,201,101,111,71.2,19.2
+www.amazon.com:lawn-garden:3610851,lawn-garden,3610851,Gardening,30,200,100,111,64.9,19.8
+www.amazon.com:office-products:172574,office-products,172574,Office Electronics,29,200,100,111,45.9,5.5
+www.amazon.com:office-products:1069242,office-products,1069242,Office Supplies,30,200,100,119,53.8,15.6
+www.amazon.com:arts-crafts:378733011,arts-crafts,378733011,Craft Supplies,30,198,98,122,61.5,16.4
+www.amazon.com:baby-products:166777011,baby-products,166777011,Feeding,30,197,97,114,63.2,17.7
+www.amazon.com:baby-products:695338011,baby-products,695338011,Nursery,30,196,96,118,82.2,19.9
+www.amazon.com:beauty:11060451,beauty,11060451,Skin Care,29,196,96,122,75.4,34.3
+www.amazon.com:electronics:172526,electronics,172526,GPS & Navigation,28,196,96,108,73.1,21.0
+www.amazon.com:automotive:15718271,automotive,15718271,Car Care,30,195,95,117,59.8,16.7
+www.amazon.com:hi:551240,hi,551240,Building Supplies,30,195,95,120,68.3,18.9
+www.amazon.com:hi:3754161,hi,3754161,Kitchen & Bath Fixtures,29,194,94,114,68.4,17.7
+www.amazon.com:home-garden:510240,home-garden,510240,Irons & Steamers,30,194,94,115,71.3,23.6
+www.amazon.com:pc:3011391011,pc,3011391011,Laptop Accessories,30,194,94,111,79.3,25.0
+www.amazon.com:wireless:root,wireless,,Cell Phones & Accessories,29,194,94,118,83.1,24.7
+www.amazon.com:pet-supplies:root,pet-supplies,,Pet Supplies,30,193,93,120,42.5,4.8
+www.amazon.com:baby-products:239225011,baby-products,239225011,Activity & Entertainment,30,192,92,115,67.8,17.7
+www.amazon.com:electronics:2811119011,electronics,2811119011,Cell Phones & Accessories,29,192,92,118,72.0,20.7
+www.amazon.com:home-garden:3206324011,home-garden,3206324011,"Heating, Cooling & Air Quality",30,192,92,117,79.5,19.9
+www.amazon.com:baby-products:239226011,baby-products,239226011,Gifts,30,191,91,118,76.3,19.1
+www.amazon.com:toys-and-games:196601011,toys-and-games,196601011,Baby & Toddler Toys,30,191,91,111,65.8,17.7
+www.amazon.com:hpc:3760941,hpc,3760941,Health Care,30,190,90,117,66.7,17.9
+www.amazon.com:hpc:3775161,hpc,3775161,Medical Supplies & Equipment,30,190,90,112,63.4,17.7
+www.amazon.com:kitchen:289742,kitchen,289742,"Coffee, Tea & Espresso Appliances",30,190,90,118,77.1,21.9
+www.amazon.com:automotive:15857501,automotive,15857501,Interior Accessories,30,189,89,117,71.8,17.9
+www.amazon.com:baby-products:166835011,baby-products,166835011,Car Seats,30,189,89,112,70.5,24.1
+www.amazon.com:pet-supplies:2975504011,pet-supplies,2975504011,Reptiles & Amphibians,30,189,89,111,37.8,1.2
+www.amazon.com:photo:525460,photo,525460,Digital Picture Frames,30,188,88,115,81.7,25.0
+www.amazon.com:beauty:3778591,beauty,3778591,Shave & Hair Removal,30,187,87,116,56.9,17.6
+www.amazon.com:lawn-garden:553632,lawn-garden,553632,Backyard Birding & Wildlife,28,187,87,105,56.2,13.0
+www.amazon.com:lawn-garden:4619352011,lawn-garden,4619352011,Farm & Ranch,30,185,85,110,64.5,19.8
+www.amazon.com:pet-supplies:2975312011,pet-supplies,2975312011,Dogs,30,184,84,114,51.8,12.5
+www.amazon.com:hpc:3764441,hpc,3764441,Diet & Sports Nutrition,30,183,83,113,72.6,25.0
+www.amazon.com:fashion:7586146011,fashion,7586146011,"Shoe, Jewelry & Watch Accessories",30,182,82,118,61.9,17.7
+www.amazon.com:office-products:1069102,office-products,1069102,Office Furniture & Accessories,30,182,82,124,68.5,18.4
+www.amazon.com:grocery:16310231,grocery,16310231,Beverages,30,181,81,110,71.8,22.9
+www.amazon.com:office-products:12899801,office-products,12899801,Education & Crafts,30,181,81,118,61.0,17.5
+www.amazon.com:hpc:15342811,hpc,15342811,House Supplies,30,178,78,116,62.9,17.6
+www.amazon.com:pc:172456,pc,172456,Computer Accessories & Peripherals,30,177,77,111,60.4,17.7
+www.amazon.com:electronics:667846011,electronics,667846011,Home Audio & Theater,30,176,76,121,82.6,25.0
+www.amazon.com:home-garden:1063236,home-garden,1063236,Bath,30,176,76,113,70.8,19.3
+www.amazon.com:pet-supplies:2975241011,pet-supplies,2975241011,Cats,30,175,75,121,47.1,7.0
+www.amazon.com:hi:553244,hi,553244,Measuring & Layout Tools,30,174,74,108,57.4,15.1
+www.amazon.com:grocery:2983371011,grocery,2983371011,Alcoholic Beverages,30,173,73,111,53.2,12.0
+www.amazon.com:hi:228899,hi,228899,"Paint, Wall Treatments & Supplies",30,173,73,115,48.7,7.0
+www.amazon.com:home-garden:10802561,home-garden,10802561,Cleaning Supplies,29,170,70,111,66.7,17.7
+www.amazon.com:hpc:10079992011,hpc,10079992011,Oral Care,30,170,70,115,55.7,12.3
+www.amazon.com:hi:13397451,hi,13397451,Appliances,30,168,68,107,68.2,17.7
+www.amazon.com:industrial:256167011,industrial,256167011,Abrasive & Finishing Products,30,167,67,112,56.2,16.0
+www.amazon.com:musical-instruments:11973881,musical-instruments,11973881,"DJ, Electronic Music & Karaoke",30,166,66,111,72.1,22.2
+www.amazon.com:pet-supplies:2975446011,pet-supplies,2975446011,Fish & Aquatic Pets,30,163,63,113,40.7,1.4
+www.amazon.com:baby-products:166804011,baby-products,166804011,For Moms,30,162,62,108,63.0,17.7
+www.amazon.com:grocery:16323111,grocery,16323111,Baby Foods,30,161,61,107,46.7,8.1
+www.amazon.com:industrial:10773802011,industrial,10773802011,Commercial Door Products,30,160,60,115,69.6,18.7
+www.amazon.com:musical-instruments:11965871,musical-instruments,11965871,Instrument Accessories,30,160,60,117,49.6,9.1
+www.amazon.com:baby-products:17720255011,baby-products,17720255011,Baby Care,30,158,58,111,66.7,17.7
+www.amazon.com:beauty:120225719011,beauty,120225719011,Gift Sets,30,157,57,110,85.5,24.2
+www.amazon.com:grocery:16318751,grocery,16318751,Breads & Bakery,30,157,57,102,57.8,17.5
+www.amazon.com:baby-products:166887011,baby-products,166887011,Potty Training,30,156,56,115,65.2,17.7
+www.amazon.com:industrial:256225011,industrial,256225011,"Adhesives, Sealants & Lubricants",30,156,56,109,44.0,5.3
+www.amazon.com:sporting-goods:3422351,sporting-goods,3422351,Sports Medicine,30,156,56,115,72.2,18.2
+www.amazon.com:grocery:18773724011,grocery,18773724011,Deli & Prepared Foods,30,154,54,98,48.0,8.0
+www.amazon.com:office-products:1068956,office-products,1068956,Office Lighting,30,154,54,110,78.2,25.0
+www.amazon.com:automotive:15718791,automotive,15718791,Oils & Fluids,30,153,53,109,41.3,5.0
+www.amazon.com:hpc:120225718011,hpc,120225718011,Sales & Deals,30,151,51,111,59.5,18.1
+www.amazon.com:hpc:3777371,hpc,3777371,Sexual Wellness,30,151,51,112,46.4,6.3
+www.amazon.com:pet-supplies:2975221011,pet-supplies,2975221011,Birds,30,151,51,110,30.0,0.0
+www.amazon.com:pet-supplies:2975520011,pet-supplies,2975520011,Small Animals,30,148,48,103,32.0,0.0
+www.amazon.com:grocery:16310251,grocery,16310251,Breakfast Foods,30,147,47,105,47.6,7.3
+www.amazon.com:grocery:118518014011,grocery,118518014011,Breakfast Cereal,30,144,44,107,57.0,16.7
+www.amazon.com:grocery:371460011,grocery,371460011,"Dairy, Eggs & Plant-Based Alternatives",30,135,35,89,85.4,43.2
+www.amazon.com:appliances:2242350011,appliances,2242350011,Appliance Warranties,30,70,-30,49,4.1,0.0

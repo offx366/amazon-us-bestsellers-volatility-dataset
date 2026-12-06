@@ -1,0 +1,340 @@
+{
+  "window": {
+    "first_day": "2026-09-28",
+    "start_30d": "2026-11-07",
+    "latest_day": "2026-12-06"
+  },
+  "totals": {
+    "enabled_us_lists": 200,
+    "complete_snapshots": 10324,
+    "distinct_asins_all_time": 47115,
+    "qualified_lists_30d": 197,
+    "qualified_priced_asins_30d": 19088,
+    "pct_asins_10pct_swing_30d": 64.9,
+    "median_price_swing_pct_30d": 17.7
+  },
+  "by_department": [
+    {
+      "department": "home-garden",
+      "lists": 10,
+      "avg_unique_asins_30d": 220.2,
+      "churn_ratio_pct": 120.2,
+      "priced_asins": 988,
+      "pct_with_10pct_price_swing": 76.1,
+      "median_price_swing_pct": 21.4
+    },
+    {
+      "department": "electronics",
+      "lists": 9,
+      "avg_unique_asins_30d": 207.1,
+      "churn_ratio_pct": 107.1,
+      "priced_asins": 845,
+      "pct_with_10pct_price_swing": 73.0,
+      "median_price_swing_pct": 21.2
+    },
+    {
+      "department": "fashion",
+      "lists": 9,
+      "avg_unique_asins_30d": 374.6,
+      "churn_ratio_pct": 274.6,
+      "priced_asins": 884,
+      "pct_with_10pct_price_swing": 72.7,
+      "median_price_swing_pct": 23.5
+    },
+    {
+      "department": "beauty",
+      "lists": 10,
+      "avg_unique_asins_30d": 204.5,
+      "churn_ratio_pct": 104.5,
+      "priced_asins": 969,
+      "pct_with_10pct_price_swing": 71.7,
+      "median_price_swing_pct": 25.0
+    },
+    {
+      "department": "sporting-goods",
+      "lists": 9,
+      "avg_unique_asins_30d": 280.7,
+      "churn_ratio_pct": 180.7,
+      "priced_asins": 803,
+      "pct_with_10pct_price_swing": 71.6,
+      "median_price_swing_pct": 21.9
+    },
+    {
+      "department": "toys-and-games",
+      "lists": 10,
+      "avg_unique_asins_30d": 247.4,
+      "churn_ratio_pct": 147.4,
+      "priced_asins": 1045,
+      "pct_with_10pct_price_swing": 70.1,
+      "median_price_swing_pct": 25.0
+    },
+    {
+      "department": "kitchen",
+      "lists": 10,
+      "avg_unique_asins_30d": 269.3,
+      "churn_ratio_pct": 169.3,
+      "priced_asins": 941,
+      "pct_with_10pct_price_swing": 70.0,
+      "median_price_swing_pct": 20.0
+    },
+    {
+      "department": "baby-products",
+      "lists": 8,
+      "avg_unique_asins_30d": 180.1,
+      "churn_ratio_pct": 80.1,
+      "priced_asins": 904,
+      "pct_with_10pct_price_swing": 69.4,
+      "median_price_swing_pct": 17.7
+    },
+    {
+      "department": "hi",
+      "lists": 10,
+      "avg_unique_asins_30d": 201.3,
+      "churn_ratio_pct": 101.3,
+      "priced_asins": 1039,
+      "pct_with_10pct_price_swing": 68.5,
+      "median_price_swing_pct": 18.3
+    },
+    {
+      "department": "lawn-garden",
+      "lists": 10,
+      "avg_unique_asins_30d": 246.6,
+      "churn_ratio_pct": 146.6,
+      "priced_asins": 908,
+      "pct_with_10pct_price_swing": 67.8,
+      "median_price_swing_pct": 17.7
+    },
+    {
+      "department": "photo",
+      "lists": 9,
+      "avg_unique_asins_30d": 250.0,
+      "churn_ratio_pct": 150.0,
+      "priced_asins": 849,
+      "pct_with_10pct_price_swing": 65.4,
+      "median_price_swing_pct": 17.7
+    },
+    {
+      "department": "hpc",
+      "lists": 9,
+      "avg_unique_asins_30d": 180.8,
+      "churn_ratio_pct": 80.8,
+      "priced_asins": 852,
+      "pct_with_10pct_price_swing": 63.8,
+      "median_price_swing_pct": 17.8
+    },
+    {
+      "department": "arts-crafts",
+      "lists": 9,
+      "avg_unique_asins_30d": 234.2,
+      "churn_ratio_pct": 134.2,
+      "priced_asins": 940,
+      "pct_with_10pct_price_swing": 62.6,
+      "median_price_swing_pct": 17.7
+    },
+    {
+      "department": "industrial",
+      "lists": 9,
+      "avg_unique_asins_30d": 216.4,
+      "churn_ratio_pct": 116.4,
+      "priced_asins": 959,
+      "pct_with_10pct_price_swing": 62.6,
+      "median_price_swing_pct": 17.7
+    },
+    {
+      "department": "pc",
+      "lists": 9,
+      "avg_unique_asins_30d": 235.6,
+      "churn_ratio_pct": 135.6,
+      "priced_asins": 885,
+      "pct_with_10pct_price_swing": 61.5,
+      "median_price_swing_pct": 17.6
+    },
+    {
+      "department": "office-products",
+      "lists": 8,
+      "avg_unique_asins_30d": 194.9,
+      "churn_ratio_pct": 94.9,
+      "priced_asins": 703,
+      "pct_with_10pct_price_swing": 60.7,
+      "median_price_swing_pct": 17.1
+    },
+    {
+      "department": "automotive",
+      "lists": 9,
+      "avg_unique_asins_30d": 218.8,
+      "churn_ratio_pct": 118.8,
+      "priced_asins": 871,
+      "pct_with_10pct_price_swing": 60.2,
+      "median_price_swing_pct": 14.5
+    },
+    {
+      "department": "musical-instruments",
+      "lists": 9,
+      "avg_unique_asins_30d": 274.0,
+      "churn_ratio_pct": 174.0,
+      "priced_asins": 879,
+      "pct_with_10pct_price_swing": 59.7,
+      "median_price_swing_pct": 17.6
+    },
+    {
+      "department": "grocery",
+      "lists": 9,
+      "avg_unique_asins_30d": 161.6,
+      "churn_ratio_pct": 61.6,
+      "priced_asins": 810,
+      "pct_with_10pct_price_swing": 59.1,
+      "median_price_swing_pct": 17.6
+    },
+    {
+      "department": "wireless",
+      "lists": 5,
+      "avg_unique_asins_30d": 226.8,
+      "churn_ratio_pct": 126.8,
+      "priced_asins": 483,
+      "pct_with_10pct_price_swing": 57.1,
+      "median_price_swing_pct": 17.5
+    },
+    {
+      "department": "appliances",
+      "lists": 9,
+      "avg_unique_asins_30d": 286.2,
+      "churn_ratio_pct": 186.2,
+      "priced_asins": 769,
+      "pct_with_10pct_price_swing": 51.8,
+      "median_price_swing_pct": 11.1
+    },
+    {
+      "department": "pet-supplies",
+      "lists": 8,
+      "avg_unique_asins_30d": 180.0,
+      "churn_ratio_pct": 80.0,
+      "priced_asins": 762,
+      "pct_with_10pct_price_swing": 40.4,
+      "median_price_swing_pct": 0.2
+    }
+  ],
+  "highest_churn_lists": [
+    {
+      "department": "musical-instruments",
+      "name": "Bass Guitars",
+      "unique_asins_30d": 567,
+      "days": 30
+    },
+    {
+      "department": "fashion",
+      "name": "Girls",
+      "unique_asins_30d": 525,
+      "days": 30
+    },
+    {
+      "department": "fashion",
+      "name": "Boys",
+      "unique_asins_30d": 521,
+      "days": 30
+    },
+    {
+      "department": "sporting-goods",
+      "name": "Fan Shop",
+      "unique_asins_30d": 457,
+      "days": 30
+    },
+    {
+      "department": "photo",
+      "name": "DSLR Cameras",
+      "unique_asins_30d": 415,
+      "days": 30
+    },
+    {
+      "department": "fashion",
+      "name": "Baby",
+      "unique_asins_30d": 414,
+      "days": 30
+    },
+    {
+      "department": "fashion",
+      "name": "Novelty & More",
+      "unique_asins_30d": 414,
+      "days": 30
+    },
+    {
+      "department": "appliances",
+      "name": "Cooktops",
+      "unique_asins_30d": 379,
+      "days": 30
+    },
+    {
+      "department": "fashion",
+      "name": "Clothing, Shoes & Jewelry",
+      "unique_asins_30d": 370,
+      "days": 30
+    },
+    {
+      "department": "musical-instruments",
+      "name": "Guitars",
+      "unique_asins_30d": 370,
+      "days": 30
+    }
+  ],
+  "most_stable_lists": [
+    {
+      "department": "appliances",
+      "name": "Appliance Warranties",
+      "unique_asins_30d": 70,
+      "days": 30
+    },
+    {
+      "department": "grocery",
+      "name": "Dairy, Eggs & Plant-Based Alternatives",
+      "unique_asins_30d": 135,
+      "days": 30
+    },
+    {
+      "department": "grocery",
+      "name": "Breakfast Cereal",
+      "unique_asins_30d": 144,
+      "days": 30
+    },
+    {
+      "department": "grocery",
+      "name": "Breakfast Foods",
+      "unique_asins_30d": 147,
+      "days": 30
+    },
+    {
+      "department": "pet-supplies",
+      "name": "Small Animals",
+      "unique_asins_30d": 148,
+      "days": 30
+    },
+    {
+      "department": "hpc",
+      "name": "Sales & Deals",
+      "unique_asins_30d": 151,
+      "days": 30
+    },
+    {
+      "department": "hpc",
+      "name": "Sexual Wellness",
+      "unique_asins_30d": 151,
+      "days": 30
+    },
+    {
+      "department": "pet-supplies",
+      "name": "Birds",
+      "unique_asins_30d": 151,
+      "days": 30
+    },
+    {
+      "department": "automotive",
+      "name": "Oils & Fluids",
+      "unique_asins_30d": 153,
+      "days": 30
+    },
+    {
+      "department": "grocery",
+      "name": "Deli & Prepared Foods",
+      "unique_asins_30d": 154,
+      "days": 30
+    }
+  ]
+}
